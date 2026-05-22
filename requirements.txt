@@ -1,0 +1,13 @@
+# iMessage Claude Bridge 依赖说明
+# 本项目主要使用Python标准库开发，以下是可选功能依赖
+
+# 图片HEIC/HEIF格式转换（必须安装）
+# brew install libheif
+
+# 语音转文字功能（需要语音支持时安装）
+# pip install openai-whisper
+# 或安装支持GPU的版本：pip install openai-whisper torch torchvision torchaudio
+
+# 如果后续扩展需要添加依赖，写在下面即可
+# requests>=2.31.0
+# apscheduler>=3.10.4

@@ -1,0 +1,35 @@
+# Local secrets and personal configuration
+config.py
+.env
+.env.*
+
+# Runtime state and personal chat/session history
+state.json
+schedules/active.json
+schedules/executed.json
+schedules/*.tmp
+log/
+*.log
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Attachments and generated local data
+Attachment/
+attachments/
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
